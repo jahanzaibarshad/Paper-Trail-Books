@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-03T19:17:13.316Z",
+  "database": "isolated disposable replica set; real Atlas pending",
+  "browser": "Microsoft Edge headless; real React/Vite/API and Chart.js",
+  "checks": [
+    "Admin sign-in, JWT restore, required inventory columns and real 20-row pagination.",
+    "Live title/author search, no-results, stock filters and 320/390/768/1440 inventory layouts.",
+    "Admin adds a valid book with exact minor-unit pricing and sees the saved inventory entry.",
+    "Edit, archive-cancel, confirmed archive and restore preserve one book and its stock.",
+    "A saved sale snapshots the server price, decrements stock once, shows a receipt and refreshes inventory.",
+    "Real Chart.js bar chart contains three months, responds to date filters and shows truthful zero/empty results.",
+    "Separate staff session reads inventory while UI and server both block administrator book changes.",
+    "A conflicting stock change returns a readable error, refreshes availability and never creates a phantom sale.",
+    "Mobile navigation, Escape cleanup and the workspace guide work as actual controls.",
+    "Session reload, token removal at logout and public staff-only signup complete the real browser flow."
+  ],
+  "runtimeErrors": [],
+  "passed": true
+}

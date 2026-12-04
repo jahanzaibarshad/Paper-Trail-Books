@@ -1,0 +1,21 @@
+name: Paper Trail checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Configure isolated database directory
+        run: echo "TEST_DB_ROOT=$RUNNER_TEMP" >> "$GITHUB_ENV"
+      - run: npm ci
+      - run: npm run format:check
+      - run: npm run test:coverage
+      - run: npm run test:client
+      - run: npm run build
+      - run: npm audit --audit-level=low

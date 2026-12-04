@@ -1,0 +1,20 @@
+{
+  "verifiedOn": "2026-12-04",
+  "timeZone": "Asia/Karachi",
+  "backendTests": 78,
+  "reactTests": 21,
+  "totalTests": 99,
+  "backendCoverage": {
+    "statements": 94.2,
+    "branches": 89.17,
+    "functions": 100,
+    "lines": 95.72
+  },
+  "browserWorkflowGroups": 10,
+  "build": "passed",
+  "formatting": "passed",
+  "npmAuditVulnerabilities": 0,
+  "realAtlas": "pending private connection",
+  "publicRepository": "pending",
+  "hostedDeployment": "not performed"
+}
